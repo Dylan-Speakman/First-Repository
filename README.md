@@ -16,12 +16,33 @@ At the moment I'm learning `Python`, `Markdown`, and the history of computer sci
 
 ---
 
-## 🏎️ Hobbies
+Here's a small Python program that introduces me:
 
-| Hobby      | Why I Love It                          |
-|------------|----------------------------------------|
-| Go-Karting | The speed and a bit of friendly rivalry|
-| Gaming     | Problem solving and playing with friends|
+```python
+name = "Dylan"
+hobbies = ["Go-Karting", "Gaming"]
+
+print(f"Hi, I'm {name}!")
+for hobby in hobbies:
+    print(f"I enjoy {hobby}")
+```
+
+And the output it would produce:
+
+```text
+Hi, I'm Dylan!
+I enjoy Go-Karting
+I enjoy Gaming
+```
 
 ---
 
+## 🛠️ Skills I'm Learning
+
+| Skill        | What I'm Using It For      |
+|--------------|----------------------------|
+| Python       | Course exercises           |
+| Markdown     | Writing this README        |
+| Git & GitHub | Version control            |
+
+---
